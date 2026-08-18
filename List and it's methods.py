@@ -1,0 +1,40 @@
+a = ['Python','Java','html','pycham']
+b = [9,1,1,0]
+d = ['Healthy']
+
+print(a)
+print(a[0])
+print(a[-1])
+print(a[1:3])
+print(a[:-3])
+print(a[-3:])
+print(a[::-1])
+
+print(len(a))
+print(list(a))
+a.append('C++')
+print(a)
+a.extend(b)
+print(a)
+a.insert(4,'Sharni')
+print(a)
+a.remove('Python')
+print(a)
+x = a.pop(1)
+print(x)
+print(a)
+a.reverse()
+print(a)
+b.sort()
+print(b)
+print(a.index('Sharni'))
+print(a.count('Java'))
+c = a.copy()
+print(c)
+
+print(b + d)
+print(d*4)
+print('Healthy' in d)
+print('Healthy' not in b)
+print(b)
+

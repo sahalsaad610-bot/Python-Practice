@@ -1,0 +1,15 @@
+import numpy as np
+a = [10,20,30,40,50,60,70,80,90]
+y = np.array(a)
+print(y)
+print(y[0])
+print(y[-1])
+print(y[1:5])
+print(y + 5)
+print(y * 2)
+print(y.sum())
+print(y.max())
+print(y.min())
+print(y.shape)
+print(y.size)
+print(y.ndim)
